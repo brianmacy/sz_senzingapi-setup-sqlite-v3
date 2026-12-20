@@ -1,4 +1,7 @@
 # sz_senzingapi-setup-sqlite
+
+> **Archived.** This example is for the Senzing® SDK v3. For v4, use [sz_mem-v4](https://github.com/brianmacy/sz_mem-v4), which creates and configures a SQLite repository with the v4 SDK.
+
 Example script to setup a SQLite DB with a default configuration
 
 # API demonstrated
